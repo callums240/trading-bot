@@ -24,12 +24,26 @@ def push():
         run("push", "--quiet")
 
 
+def chain():
+    """Start the next run ourselves (GitHub's cron is unreliable). Skip if one is already waiting."""
+    if not os.environ.get("GH_TOKEN"):
+        return
+    gh = lambda *a: subprocess.run(["gh", *a], capture_output=True, text=True, cwd=ROOT)
+    q = gh("run", "list", "--workflow", "agent", "--status", "queued", "--json", "databaseId")
+    if q.returncode == 0 and q.stdout.strip() not in ("", "[]"):
+        return
+    gh("workflow", "run", "agent")
+
+
 def main():
     from alpaca.trading.client import TradingClient
     tc = TradingClient(os.environ["ALPACA_API_KEY"], os.environ["ALPACA_SECRET_KEY"], paper=True)
     clk = tc.get_clock()
     if not clk.is_open and (clk.next_open - clk.timestamp).total_seconds() > 100 * 60:
-        print("no session soon, exiting")
+        wait = (clk.next_open - clk.timestamp).total_seconds() - 90 * 60
+        print(f"no session soon, sleeping {max(wait, 0) / 60:.0f} min then chaining")
+        time.sleep(min(max(wait, 0), 5 * 3600))
+        chain()
         return 0
     rc, i, started = 0, 0, time.time()
     while time.time() - started < 7 * 3600:
@@ -44,6 +58,7 @@ def main():
             break                                  # it was open, now it's closed: day done
         time.sleep(300)
     push()
+    chain()
     return rc
 
 
