@@ -1,1 +1,4 @@
 time_et,source,strategy_version,book,ticker,side,qty,price,usd,pnl,reason
+2026-12-03 10:02,own,1,live,MSTR,buy,0.140625,71.04,9.99,,"opened 4pct+ down, no company news (rebuilt from broker fills after a push bug); stop 63.93"
+2026-12-03 10:02,own,1,live,MARA,buy,1.734977422,5.758,9.99,,"opened 4pct+ down, no company news (rebuilt from broker fills after a push bug); stop 5.18"
+2026-12-03 10:02,own,1,live,HOOD,buy,0.138553715,72.102,9.99,,"opened 4pct+ down, no company news (rebuilt from broker fills after a push bug); stop 64.88"
