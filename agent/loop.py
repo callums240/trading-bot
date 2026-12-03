@@ -17,7 +17,9 @@ FILES = ["state/agent", "agent/journal.csv", "agent/REPORT.md", "agent/review.md
 
 def push():
     run = lambda *a: subprocess.run(["git", "-C", str(ROOT), *a], capture_output=True, text=True)
-    run("add", "-f", *FILES)
+    for f in FILES:                                # one by one: a missing file must not block the rest
+        if (ROOT / f).exists():
+            run("add", "-f", f)
     if run("diff", "--cached", "--quiet").returncode != 0:
         run("commit", "-m", "agent: memory update")
         run("pull", "--rebase", "-X", "ours", "--quiet")

@@ -1,0 +1,44 @@
+{
+ "start_date": "2026-12-03",
+ "realized": {
+  "live": 0.0,
+  "v1b_no_stop": 0.0
+ },
+ "pos": {
+  "live": {
+   "MSTR": {
+    "qty": 0.140625,
+    "entry": 71.04,
+    "since": "2026-12-03",
+    "stop": 63.9288888888889,
+    "source": "own"
+   },
+   "MARA": {
+    "qty": 1.734977422,
+    "entry": 5.758,
+    "since": "2026-12-03",
+    "stop": 5.181623623385688,
+    "source": "own"
+   },
+   "HOOD": {
+    "qty": 0.138553715,
+    "entry": 72.102,
+    "since": "2026-12-03",
+    "stop": 64.88458255291098,
+    "source": "own"
+   }
+  },
+  "v1b_no_stop": {}
+ },
+ "day": "2026-12-03",
+ "day_start_equity": 50.0,
+ "proceeds_today": 0.0,
+ "checked": [
+  "MSTR",
+  "MARA",
+  "HOOD"
+ ],
+ "signals_today": 3,
+ "no_trade_logged": true,
+ "review_day": null
+}
