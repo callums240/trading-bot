@@ -1,7 +1,7 @@
-# Agent report, Thu 03 Dec 2026 13:26 ET (PAPER)
+# Agent report, Thu 03 Dec 2026 13:41 ET (PAPER)
 
-**Balance (agent's own $50):** $50.22  |  **Today:** +0.22  |  **Since start:** +0.22
-**Holding:** MSTR (-0.9%), MARA (+2.7%), HOOD (+0.4%)
+**Balance (agent's own $50):** $50.02  |  **Today:** +0.02  |  **Since start:** +0.02
+**Holding:** MSTR (-1.6%), MARA (+1.7%), HOOD (+0.2%)
 **Strategy:** v1 no-news dip (see strategy.md)
 
 **Finished trades:** 0 (win rate 0%, average win $0.00, average loss $0.00). *Expectancy* = average profit per trade: $+0.00.
