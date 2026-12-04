@@ -1,13 +1,13 @@
-# Agent report, Thu 03 Dec 2026 15:57 ET (PAPER)
+# Agent report, Fri 04 Dec 2026 09:40 ET (PAPER)
 
-**Balance (agent's own $50):** $50.23  |  **Today:** +0.23  |  **Since start:** +0.23
-**Holding:** MSTR (+0.0%), MARA (+0.6%), HOOD (+1.6%)
+**Balance (agent's own $50):** $49.40  |  **Today:** -0.25  |  **Since start:** -0.60
+**Holding:** MSTR (-2.6%), MARA (-2.6%), HOOD (-0.8%)
 **Strategy:** v1 no-news dip (see strategy.md)
 
 **Finished trades:** 0 (win rate 0%, average win $0.00, average loss $0.00). *Expectancy* = average profit per trade: $+0.00.
 **Shadow v1b (no price stop):** 0 trades, expectancy $+0.00. Rule: switch only after 30+ shadow trades AND clearly better.
 
-Signals today: 3. Last 5 journal lines:
+Signals today: 0. Last 5 journal lines:
 ```
 time_et,source,strategy_version,book,ticker,side,qty,price,usd,pnl,reason
 2026-12-03 10:02,own,1,live,MSTR,buy,0.140625,71.04,9.99,,"opened 4pct+ down, no company news (rebuilt from broker fills after a push bug); stop 63.93"

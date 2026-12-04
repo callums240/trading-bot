@@ -30,15 +30,11 @@
   },
   "v1b_no_stop": {}
  },
- "day": "2026-12-03",
- "day_start_equity": 50.0,
+ "day": "2026-12-04",
+ "day_start_equity": 49.652900546894,
  "proceeds_today": 0.0,
- "checked": [
-  "MSTR",
-  "MARA",
-  "HOOD"
- ],
- "signals_today": 3,
- "no_trade_logged": true,
+ "checked": [],
+ "signals_today": 0,
+ "no_trade_logged": false,
  "review_day": "2026-12-03"
 }
