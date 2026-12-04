@@ -28,13 +28,51 @@
     "source": "own"
    }
   },
-  "v1b_no_stop": {}
+  "v1b_no_stop": {
+   "ARM": {
+    "qty": 0.06023627138252542,
+    "entry": 162.705,
+    "since": "2026-12-04",
+    "stop": null,
+    "source": "own"
+   },
+   "MRVL": {
+    "qty": 0.06451252327075961,
+    "entry": 151.92,
+    "since": "2026-12-04",
+    "stop": null,
+    "source": "own"
+   },
+   "LRCX": {
+    "qty": 0.04984864724731092,
+    "entry": 196.61,
+    "since": "2026-12-04",
+    "stop": null,
+    "source": "own"
+   }
+  }
  },
  "day": "2026-12-04",
  "day_start_equity": 49.652900546894,
  "proceeds_today": 0.0,
- "checked": [],
- "signals_today": 0,
+ "checked": [
+  "ARM",
+  "NVDA",
+  "ORCL",
+  "MRVL",
+  "MU",
+  "LRCX",
+  "INTC",
+  "AMD",
+  "DELL",
+  "KLAC",
+  "AMAT",
+  "SMCI",
+  "AVGO",
+  "TSM",
+  "RIOT"
+ ],
+ "signals_today": 10,
  "no_trade_logged": false,
  "review_day": "2026-12-03"
 }
