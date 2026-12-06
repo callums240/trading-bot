@@ -41,14 +41,14 @@ def main():
     from alpaca.trading.client import TradingClient
     tc = TradingClient(os.environ["ALPACA_API_KEY"], os.environ["ALPACA_SECRET_KEY"], paper=True)
     clk = tc.get_clock()
-    if not clk.is_open and (clk.next_open - clk.timestamp).total_seconds() > 100 * 60:
-        wait = (clk.next_open - clk.timestamp).total_seconds() - 90 * 60
+    if not clk.is_open and (clk.next_open - clk.timestamp).total_seconds() > 30 * 60:
+        wait = (clk.next_open - clk.timestamp).total_seconds() - 20 * 60
         print(f"no session soon, sleeping {max(wait, 0) / 60:.0f} min then chaining")
         time.sleep(min(max(wait, 0), 5 * 3600))
         chain()
         return 0
     rc, i, started = 0, 0, time.time()
-    while time.time() - started < 7 * 3600:
+    while time.time() - started < 5.5 * 3600:      # GitHub kills jobs at 6h; chain() hands over to a fresh run
         clk = tc.get_clock()
         if clk.is_open:
             r = subprocess.run([sys.executable, "-m", "agent.run"], cwd=ROOT).returncode
