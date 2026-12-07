@@ -1,17 +1,17 @@
-# Agent report, Fri 04 Dec 2026 13:57 ET (PAPER)
+# Agent report, Mon 07 Dec 2026 09:41 ET (PAPER)
 
-**Balance (agent's own $50):** $47.90  |  **Today:** -1.75  |  **Since start:** -2.10
-**Holding:** MSTR (-9.8%), MARA (-7.9%), HOOD (-3.3%)
-**Strategy:** v1 no-news dip (see strategy.md)
+**Balance (agent's own $50):** $46.52  |  **Today:** -0.42  |  **Since start:** -3.48
+**Holding:** HOOD (-5.0%)
+**Strategy:** v2 no-news dip (see strategy.md)
 
-**Finished trades:** 0 (win rate 0%, average win $0.00, average loss $0.00). *Expectancy* = average profit per trade: $+0.00.
+**Finished trades:** 2 (win rate 0%, average win $0.00, average loss $-1.48). *Expectancy* = average profit per trade: $-1.48.
 **Shadow v1b (no price stop):** 0 trades, expectancy $+0.00. Rule: switch only after 30+ shadow trades AND clearly better.
 
-Signals today: 10. Last 5 journal lines:
+Signals today: 0. Last 5 journal lines:
 ```
-2026-12-04 10:00,own,1,live,DELL,skip,,355.1000,,,"opened -5.2%, no company news; but already holding 3 positions"
-2026-12-04 10:00,own,1,live,KLAC,skip,,145.2750,,,"opened -5.1%, no company news; but already holding 3 positions"
-2026-12-04 10:00,own,1,live,AMAT,skip,,322.6250,,,"opened -5.1%, no company news; but already holding 3 positions"
-2026-12-04 10:00,own,1,live,SMCI,skip,,24.3400,,,"opened -5.0%, no company news; but already holding 3 positions"
 2026-12-04 10:00,own,1,live,RIOT,skip,,18.9200,,,"opened -4.0%, no company news; but already holding 3 positions"
+2026-12-07 09:30,own,2,live,MSTR,sell,0.140625,63.5600,8.94,-1.05,stop hit (-10.4%)
+2026-12-07 09:30,own,2,live,MARA,sell-failed,1.734977,4.9300,,,stop hit (-14.4%) (order did not fill)
+2026-12-07 09:36,own,2,live,MARA,sell-failed,1.734977,4.6950,,,stop hit (-18.5%) (order did not fill)
+2026-12-07 09:41,own,2,live,MARA,sell,1.734977,4.6500,8.07,-1.92,stop hit (-19.2%)
 ```

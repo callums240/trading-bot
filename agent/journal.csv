@@ -15,3 +15,7 @@ time_et,source,strategy_version,book,ticker,side,qty,price,usd,pnl,reason
 2026-12-04 10:00,own,1,live,AMAT,skip,,322.6250,,,"opened -5.1%, no company news; but already holding 3 positions"
 2026-12-04 10:00,own,1,live,SMCI,skip,,24.3400,,,"opened -5.0%, no company news; but already holding 3 positions"
 2026-12-04 10:00,own,1,live,RIOT,skip,,18.9200,,,"opened -4.0%, no company news; but already holding 3 positions"
+2026-12-07 09:30,own,2,live,MSTR,sell,0.140625,63.5600,8.94,-1.05,stop hit (-10.4%)
+2026-12-07 09:30,own,2,live,MARA,sell-failed,1.734977,4.9300,,,stop hit (-14.4%) (order did not fill)
+2026-12-07 09:36,own,2,live,MARA,sell-failed,1.734977,4.6950,,,stop hit (-18.5%) (order did not fill)
+2026-12-07 09:41,own,2,live,MARA,sell,1.734977,4.6500,8.07,-1.92,stop hit (-19.2%)

@@ -1,25 +1,11 @@
 {
  "start_date": "2026-12-03",
  "realized": {
-  "live": 0.0,
+  "live": -2.974229983576,
   "v1b_no_stop": 0.0
  },
  "pos": {
   "live": {
-   "MSTR": {
-    "qty": 0.140625,
-    "entry": 71.04,
-    "since": "2026-12-03",
-    "stop": 63.9288888888889,
-    "source": "own"
-   },
-   "MARA": {
-    "qty": 1.734977422,
-    "entry": 5.758,
-    "since": "2026-12-03",
-    "stop": 5.181623623385688,
-    "source": "own"
-   },
    "HOOD": {
     "qty": 0.138553715,
     "entry": 72.102,
@@ -52,27 +38,11 @@
    }
   }
  },
- "day": "2026-12-04",
- "day_start_equity": 49.652900546894,
- "proceeds_today": 0.0,
- "checked": [
-  "ARM",
-  "NVDA",
-  "ORCL",
-  "MRVL",
-  "MU",
-  "LRCX",
-  "INTC",
-  "AMD",
-  "DELL",
-  "KLAC",
-  "AMAT",
-  "SMCI",
-  "AVGO",
-  "TSM",
-  "RIOT"
- ],
- "signals_today": 10,
+ "day": "2026-12-07",
+ "day_start_equity": 46.942710002729,
+ "proceeds_today": 17.0057700123,
+ "checked": [],
+ "signals_today": 0,
  "no_trade_logged": false,
  "review_day": "2026-12-03"
 }
