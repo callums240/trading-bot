@@ -27,7 +27,28 @@ load_dotenv(ROOT / ".env")
 
 from agent import guard  # noqa: E402
 
-VERSION = 1
+VERSION = 2
+# Stocks that tend to fall together. v2 holds at most ONE from each group, so a single bad
+# theme (e.g. bitcoin dropping) can't fill every slot. Not in a group = its own group.
+GROUPS = {
+    "crypto": "COIN HOOD MSTR MARA RIOT",
+    "semis": "NVDA AMD INTC MU QCOM TXN AMAT LRCX KLAC MRVL SMCI AVGO TSM ASML ARM",
+    "china": "BABA JD PDD BIDU NIO",
+    "travel": "CCL RCL NCLH DAL UAL AAL ABNB",
+    "ev": "TSLA RIVN LCID",
+    "solar": "ENPH FSLR PLUG",
+    "fintech": "SOFI AFRM UPST PYPL",
+    "banks": "JPM BAC GS MS C WFC SCHW",
+    "space_quantum": "RKLB ASTS IONQ",
+    "oil": "XOM CVX OXY SLB",
+}
+GROUP_OF = {t: g for g, ts in GROUPS.items() for t in ts.split()}
+
+
+def same_group_held(sym, held):
+    g = GROUP_OF.get(sym)
+    return next((h for h in held if g and GROUP_OF.get(h) == g), None)
+
 JOURNAL = ROOT / "agent" / "journal.csv"
 REPORT = ROOT / "agent" / "REPORT.md"
 REVIEW = ROOT / "agent" / "review.md"
@@ -193,12 +214,18 @@ def scan_entries(s, m, tc, prices, dry):
         why = f"opened {gap:+.1%}, no company news"
         eq = equity(s, prices)
         # shadow book: same signal, no price stop, no money
-        if sym not in s["pos"]["v1b_no_stop"] and len(s["pos"]["v1b_no_stop"]) < MAX_POS:
+        if (sym not in s["pos"]["v1b_no_stop"] and len(s["pos"]["v1b_no_stop"]) < MAX_POS
+                and not same_group_held(sym, s["pos"]["v1b_no_stop"])):
             usd = guard.MAX_POSITION_PCT * eq
             s["pos"]["v1b_no_stop"][sym] = {"qty": usd / px, "entry": px, "since": str(m.today), "stop": None, "source": "own"}
             journal(m.now, "v1b_no_stop", "own", sym, "buy", usd / px, px, usd, None, why + " (shadow)", dry)
         if len(s["pos"]["live"]) >= MAX_POS:
             journal(m.now, "live", "own", sym, "skip", 0, px, 0, None, f"{why}; but already holding {MAX_POS} positions", dry)
+            continue
+        twin = same_group_held(sym, s["pos"]["live"])
+        if twin:
+            journal(m.now, "live", "own", sym, "skip", 0, px, 0, None,
+                    f"{why}; but already holding {twin} from the same group ({GROUP_OF[sym]})", dry)
             continue
         try:
             want = guard.MAX_POSITION_PCT * eq
