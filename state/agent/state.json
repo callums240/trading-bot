@@ -41,8 +41,20 @@
  "day": "2026-12-07",
  "day_start_equity": 46.942710002729,
  "proceeds_today": 17.0057700123,
- "checked": [],
- "signals_today": 0,
+ "checked": [
+  "TSLA",
+  "NVDA",
+  "MU",
+  "DELL",
+  "AMD",
+  "MRVL",
+  "TSM",
+  "SMCI",
+  "INTC",
+  "ANET",
+  "ARM"
+ ],
+ "signals_today": 4,
  "no_trade_logged": false,
  "review_day": "2026-12-03"
 }

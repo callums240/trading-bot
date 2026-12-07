@@ -19,3 +19,7 @@ time_et,source,strategy_version,book,ticker,side,qty,price,usd,pnl,reason
 2026-12-07 09:30,own,2,live,MARA,sell-failed,1.734977,4.9300,,,stop hit (-14.4%) (order did not fill)
 2026-12-07 09:36,own,2,live,MARA,sell-failed,1.734977,4.6950,,,stop hit (-18.5%) (order did not fill)
 2026-12-07 09:41,own,2,live,MARA,sell,1.734977,4.6500,8.07,-1.92,stop hit (-19.2%)
+2026-12-07 10:01,own,2,live,AMD,skip,,424.4050,,,"opened -5.6%, no company news; refused by guard: only $0.00 of settled cash/room: too small"
+2026-12-07 10:01,own,2,live,TSM,skip,,340.0400,,,"opened -4.3%, no company news; refused by guard: only $0.00 of settled cash/room: too small"
+2026-12-07 10:01,own,2,live,ANET,skip,,191.1200,,,"opened -4.2%, no company news; refused by guard: only $0.00 of settled cash/room: too small"
+2026-12-07 10:01,own,2,live,ARM,skip,,154.3600,,,"opened -4.0%, no company news; refused by guard: only $0.00 of settled cash/room: too small"
