@@ -1,7 +1,7 @@
-# Agent report, Wed 09 Dec 2026 09:55 ET (PAPER)
+# Agent report, Wed 09 Dec 2026 10:10 ET (PAPER)
 
-**Balance (agent's own $50):** $47.17  |  **Today:** +0.20  |  **Since start:** -2.83
-**Holding:** HOOD (+1.4%)
+**Balance (agent's own $50):** $47.19  |  **Today:** +0.22  |  **Since start:** -2.81
+**Holding:** HOOD (+1.6%)
 **Strategy:** v2 no-news dip (see strategy.md)
 
 **Finished trades:** 2 (win rate 0%, average win $0.00, average loss $-1.48). *Expectancy* = average profit per trade: $-1.48.
@@ -9,9 +9,9 @@
 
 Signals today: 0. Last 5 journal lines:
 ```
-2026-12-07 10:01,own,2,live,AMD,skip,,424.4050,,,"opened -5.6%, no company news; refused by guard: only $0.00 of settled cash/room: too small"
 2026-12-07 10:01,own,2,live,TSM,skip,,340.0400,,,"opened -4.3%, no company news; refused by guard: only $0.00 of settled cash/room: too small"
 2026-12-07 10:01,own,2,live,ANET,skip,,191.1200,,,"opened -4.2%, no company news; refused by guard: only $0.00 of settled cash/room: too small"
 2026-12-07 10:01,own,2,live,ARM,skip,,154.3600,,,"opened -4.0%, no company news; refused by guard: only $0.00 of settled cash/room: too small"
 2026-12-08 10:10,own,2,live,-,no-trade,,,,,no stock opened 4%+ down with no company news
+2026-12-09 10:10,own,2,live,-,no-trade,,,,,no stock opened 4%+ down with no company news
 ```
