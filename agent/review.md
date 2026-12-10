@@ -2,3 +2,4 @@
 2026-12-07 equity $46.61 trades 2 win 0% expectancy $-1.48
 2026-12-08 equity $46.64 trades 2 win 0% expectancy $-1.48
 2026-12-09 equity $47.34 trades 2 win 0% expectancy $-1.48
+2026-12-10 equity $46.36 trades 2 win 0% expectancy $-1.48

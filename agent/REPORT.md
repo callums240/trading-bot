@@ -1,7 +1,7 @@
-# Agent report, Thu 10 Dec 2026 15:53 ET (PAPER)
+# Agent report, Thu 10 Dec 2026 15:58 ET (PAPER)
 
-**Balance (agent's own $50):** $46.41  |  **Today:** -0.88  |  **Since start:** -3.59
-**Holding:** HOOD (-3.7%), CAT (-2.6%)
+**Balance (agent's own $50):** $46.36  |  **Today:** -0.93  |  **Since start:** -3.64
+**Holding:** HOOD (-3.9%), CAT (-2.9%)
 **Strategy:** v2 no-news dip (see strategy.md)
 
 **Finished trades:** 2 (win rate 0%, average win $0.00, average loss $-1.48). *Expectancy* = average profit per trade: $-1.48.
