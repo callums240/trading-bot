@@ -12,6 +12,13 @@
     "since": "2026-12-03",
     "stop": 64.88458255291098,
     "source": "own"
+   },
+   "CAT": {
+    "qty": 0.017307706,
+    "entry": 544.844,
+    "since": "2026-12-10",
+    "stop": 490.31534839924024,
+    "source": "own"
    }
   },
   "v1b_no_stop": {
@@ -41,8 +48,11 @@
  "day": "2026-12-10",
  "day_start_equity": 47.287359430344,
  "proceeds_today": 0.0,
- "checked": [],
- "signals_today": 0,
+ "checked": [
+  "ADBE",
+  "CAT"
+ ],
+ "signals_today": 1,
  "no_trade_logged": false,
  "review_day": "2026-12-09"
 }

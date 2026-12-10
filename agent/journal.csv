@@ -25,3 +25,4 @@ time_et,source,strategy_version,book,ticker,side,qty,price,usd,pnl,reason
 2026-12-07 10:01,own,2,live,ARM,skip,,154.3600,,,"opened -4.0%, no company news; refused by guard: only $0.00 of settled cash/room: too small"
 2026-12-08 10:10,own,2,live,-,no-trade,,,,,no stock opened 4%+ down with no company news
 2026-12-09 10:10,own,2,live,-,no-trade,,,,,no stock opened 4%+ down with no company news
+2026-12-10 10:00,own,2,live,CAT,buy,0.017308,544.8440,9.43,,"opened -4.0%, no company news; stop 490.32"
