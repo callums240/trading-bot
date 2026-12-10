@@ -1,6 +1,6 @@
-# Agent report, Wed 09 Dec 2026 15:59 ET (PAPER)
+# Agent report, Thu 10 Dec 2026 09:40 ET (PAPER)
 
-**Balance (agent's own $50):** $47.34  |  **Today:** +0.37  |  **Since start:** -2.66
+**Balance (agent's own $50):** $47.34  |  **Today:** +0.05  |  **Since start:** -2.66
 **Holding:** HOOD (+3.1%)
 **Strategy:** v2 no-news dip (see strategy.md)
 
