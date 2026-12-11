@@ -48,8 +48,14 @@
  "day": "2026-12-11",
  "day_start_equity": 46.21676712657,
  "proceeds_today": 0.0,
- "checked": [],
+ "checked": [
+  "GME",
+  "DELL",
+  "CVX",
+  "XOM",
+  "OXY"
+ ],
  "signals_today": 0,
- "no_trade_logged": false,
+ "no_trade_logged": true,
  "review_day": "2026-12-10"
 }
