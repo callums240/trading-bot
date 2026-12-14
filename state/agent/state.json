@@ -48,7 +48,10 @@
  "day": "2026-12-14",
  "day_start_equity": 46.23904803380999,
  "proceeds_today": 0.0,
- "checked": [],
+ "checked": [
+  "BMY",
+  "BA"
+ ],
  "signals_today": 0,
  "no_trade_logged": false,
  "review_day": "2026-12-11"
