@@ -1,6 +1,6 @@
-# Agent report, Tue 15 Dec 2026 13:57 ET (PAPER)
+# Agent report, Tue 15 Dec 2026 14:12 ET (PAPER)
 
-**Balance (agent's own $50):** $45.74  |  **Today:** -0.37  |  **Since start:** -4.26
+**Balance (agent's own $50):** $45.74  |  **Today:** -0.36  |  **Since start:** -4.26
 **Holding:** CAT (-2.6%)
 **Strategy:** v2 no-news dip (see strategy.md)
 
