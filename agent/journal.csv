@@ -29,3 +29,4 @@ time_et,source,strategy_version,book,ticker,side,qty,price,usd,pnl,reason
 2026-12-11 10:10,own,2,live,-,no-trade,,,,,no stock opened 4%+ down with no company news
 2026-12-14 10:10,own,2,live,-,no-trade,,,,,no stock opened 4%+ down with no company news
 2026-12-15 10:10,own,2,live,-,no-trade,,,,,no stock opened 4%+ down with no company news
+2026-12-15 11:36,own,2,live,HOOD,sell,0.138554,64.6080,8.95,-1.04,stop hit (-10.4%)

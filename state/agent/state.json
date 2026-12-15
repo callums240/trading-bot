@@ -1,18 +1,11 @@
 {
  "start_date": "2026-12-03",
  "realized": {
-  "live": -2.974229983576,
+  "live": -4.012551523786,
   "v1b_no_stop": 0.0
  },
  "pos": {
   "live": {
-   "HOOD": {
-    "qty": 0.138553715,
-    "entry": 72.102,
-    "since": "2026-12-03",
-    "stop": 64.88458255291098,
-    "source": "own"
-   },
    "CAT": {
     "qty": 0.017307706,
     "entry": 544.844,
@@ -47,7 +40,7 @@
  },
  "day": "2026-12-15",
  "day_start_equity": 46.103111189785,
- "proceeds_today": 0.0,
+ "proceeds_today": 8.95167841872,
  "checked": [],
  "signals_today": 0,
  "no_trade_logged": true,
