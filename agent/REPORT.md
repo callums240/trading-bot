@@ -1,7 +1,7 @@
-# Agent report, Wed 16 Dec 2026 09:55 ET (PAPER)
+# Agent report, Wed 16 Dec 2026 10:10 ET (PAPER)
 
-**Balance (agent's own $50):** $45.94  |  **Today:** -0.13  |  **Since start:** -4.06
-**Holding:** CAT (-0.5%)
+**Balance (agent's own $50):** $46.04  |  **Today:** -0.03  |  **Since start:** -3.96
+**Holding:** CAT (+0.6%)
 **Strategy:** v2 no-news dip (see strategy.md)
 
 **Finished trades:** 3 (win rate 0%, average win $0.00, average loss $-1.34). *Expectancy* = average profit per trade: $-1.34.
@@ -9,9 +9,9 @@
 
 Signals today: 0. Last 5 journal lines:
 ```
-2026-12-10 10:00,own,2,live,CAT,buy,0.017308,544.8440,9.43,,"opened -4.0%, no company news; stop 490.32"
 2026-12-11 10:10,own,2,live,-,no-trade,,,,,no stock opened 4%+ down with no company news
 2026-12-14 10:10,own,2,live,-,no-trade,,,,,no stock opened 4%+ down with no company news
 2026-12-15 10:10,own,2,live,-,no-trade,,,,,no stock opened 4%+ down with no company news
 2026-12-15 11:36,own,2,live,HOOD,sell,0.138554,64.6080,8.95,-1.04,stop hit (-10.4%)
+2026-12-16 10:10,own,2,live,-,no-trade,,,,,no stock opened 4%+ down with no company news
 ```
