@@ -38,11 +38,11 @@
    }
   }
  },
- "day": "2026-12-15",
- "day_start_equity": 46.103111189785,
- "proceeds_today": 8.95167841872,
+ "day": "2026-12-16",
+ "day_start_equity": 46.07045623419,
+ "proceeds_today": 0.0,
  "checked": [],
  "signals_today": 0,
- "no_trade_logged": true,
+ "no_trade_logged": false,
  "review_day": "2026-12-15"
 }
