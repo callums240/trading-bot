@@ -1,17 +1,17 @@
-# Agent report, Wed 16 Dec 2026 15:58 ET (PAPER)
+# Agent report, Thu 17 Dec 2026 09:40 ET (PAPER)
 
-**Balance (agent's own $50):** $45.98  |  **Today:** -0.09  |  **Since start:** -4.02
-**Holding:** CAT (-0.0%)
+**Balance (agent's own $50):** $46.27  |  **Today:** +0.02  |  **Since start:** -3.73
+**Holding:** CAT (+3.0%)
 **Strategy:** v2 no-news dip (see strategy.md)
 
 **Finished trades:** 3 (win rate 0%, average win $0.00, average loss $-1.34). *Expectancy* = average profit per trade: $-1.34.
-**Shadow v1b (no price stop):** 0 trades, expectancy $+0.00. Rule: switch only after 30+ shadow trades AND clearly better.
+**Shadow v1b (no price stop):** 2 trades, expectancy $+1.01. Rule: switch only after 30+ shadow trades AND clearly better.
 
 Signals today: 0. Last 5 journal lines:
 ```
-2026-12-11 10:10,own,2,live,-,no-trade,,,,,no stock opened 4%+ down with no company news
-2026-12-14 10:10,own,2,live,-,no-trade,,,,,no stock opened 4%+ down with no company news
 2026-12-15 10:10,own,2,live,-,no-trade,,,,,no stock opened 4%+ down with no company news
 2026-12-15 11:36,own,2,live,HOOD,sell,0.138554,64.6080,8.95,-1.04,stop hit (-10.4%)
 2026-12-16 10:10,own,2,live,-,no-trade,,,,,no stock opened 4%+ down with no company news
+2026-12-17 09:30,own,2,v1b_no_stop,ARM,sell,0.060236,182.6250,11.00,1.20,target hit (+12.2%)
+2026-12-17 09:30,own,2,v1b_no_stop,MRVL,sell,0.064513,164.8400,10.63,0.83,target hit (+8.5%)
 ```
