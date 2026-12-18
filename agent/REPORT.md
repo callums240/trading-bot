@@ -1,6 +1,6 @@
-# Agent report, Fri 18 Dec 2026 14:53 ET (PAPER)
+# Agent report, Fri 18 Dec 2026 15:08 ET (PAPER)
 
-**Balance (agent's own $50):** $46.72  |  **Today:** +0.32  |  **Since start:** -3.28
+**Balance (agent's own $50):** $46.73  |  **Today:** +0.33  |  **Since start:** -3.27
 **Holding:** CAT (+5.3%), MSTR (+2.6%)
 **Strategy:** v2 no-news dip (see strategy.md)
 
