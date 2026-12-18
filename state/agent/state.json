@@ -12,6 +12,13 @@
     "since": "2026-12-10",
     "stop": 490.31534839924024,
     "source": "own"
+   },
+   "MSTR": {
+    "qty": 0.162905946,
+    "entry": 56.904,
+    "since": "2026-12-18",
+    "stop": 51.20618715527671,
+    "source": "own"
    }
   },
   "v1b_no_stop": {
@@ -21,14 +28,24 @@
     "since": "2026-12-04",
     "stop": null,
     "source": "own"
+   },
+   "MSTR": {
+    "qty": 0.16312962945528997,
+    "entry": 56.9,
+    "since": "2026-12-18",
+    "stop": null,
+    "source": "own"
    }
   }
  },
  "day": "2026-12-18",
  "day_start_equity": 46.400254572019996,
  "proceeds_today": 0.0,
- "checked": [],
- "signals_today": 0,
+ "checked": [
+  "MU",
+  "MSTR"
+ ],
+ "signals_today": 1,
  "no_trade_logged": false,
  "review_day": "2026-12-17"
 }
