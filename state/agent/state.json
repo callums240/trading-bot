@@ -38,14 +38,11 @@
    }
   }
  },
- "day": "2026-12-18",
- "day_start_equity": 46.400254572019996,
+ "day": "2026-12-21",
+ "day_start_equity": 46.734648068325995,
  "proceeds_today": 0.0,
- "checked": [
-  "MU",
-  "MSTR"
- ],
- "signals_today": 1,
+ "checked": [],
+ "signals_today": 0,
  "no_trade_logged": false,
  "review_day": "2026-12-18"
 }
