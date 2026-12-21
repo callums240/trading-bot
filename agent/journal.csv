@@ -36,3 +36,4 @@ time_et,source,strategy_version,book,ticker,side,qty,price,usd,pnl,reason
 2026-12-17 10:10,own,2,live,-,no-trade,,,,,no stock opened 4%+ down with no company news
 2026-12-18 10:00,own,2,v1b_no_stop,MSTR,buy,0.163130,56.9000,9.28,,"opened -5.8%, no company news (shadow)"
 2026-12-18 10:00,own,2,live,MSTR,buy,0.162906,56.9040,9.27,,"opened -5.8%, no company news; stop 51.21"
+2026-12-21 10:10,own,2,live,-,no-trade,,,,,no stock opened 4%+ down with no company news
