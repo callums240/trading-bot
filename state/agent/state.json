@@ -19,6 +19,13 @@
     "since": "2026-12-18",
     "stop": 51.20618715527671,
     "source": "own"
+   },
+   "KLAC": {
+    "qty": 0.068243924,
+    "entry": 136.862,
+    "since": "2026-12-22",
+    "stop": 123.1652379528217,
+    "source": "own"
    }
   },
   "v1b_no_stop": {
@@ -35,14 +42,34 @@
     "since": "2026-12-18",
     "stop": null,
     "source": "own"
+   },
+   "DELL": {
+    "qty": 0.027563940555976524,
+    "entry": 339.11,
+    "since": "2026-12-22",
+    "stop": null,
+    "source": "own"
    }
   }
  },
  "day": "2026-12-22",
  "day_start_equity": 46.599150081306,
  "proceeds_today": 0.0,
- "checked": [],
- "signals_today": 0,
+ "checked": [
+  "LRCX",
+  "MRVL",
+  "AMAT",
+  "KLAC",
+  "ARM",
+  "MU",
+  "AMD",
+  "DELL",
+  "NVDA",
+  "ASML",
+  "IONQ",
+  "TSM"
+ ],
+ "signals_today": 3,
  "no_trade_logged": false,
  "review_day": "2026-12-21"
 }

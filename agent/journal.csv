@@ -37,3 +37,7 @@ time_et,source,strategy_version,book,ticker,side,qty,price,usd,pnl,reason
 2026-12-18 10:00,own,2,v1b_no_stop,MSTR,buy,0.163130,56.9000,9.28,,"opened -5.8%, no company news (shadow)"
 2026-12-18 10:00,own,2,live,MSTR,buy,0.162906,56.9040,9.27,,"opened -5.8%, no company news; stop 51.21"
 2026-12-21 10:10,own,2,live,-,no-trade,,,,,no stock opened 4%+ down with no company news
+2026-12-22 10:00,own,2,live,KLAC,buy,0.068244,136.8620,9.34,,"opened -5.6%, no company news; stop 123.17"
+2026-12-22 10:00,own,2,v1b_no_stop,DELL,buy,0.027564,339.1100,9.35,,"opened -4.9%, no company news (shadow)"
+2026-12-22 10:00,own,2,live,DELL,skip,,339.1100,,,"opened -4.9%, no company news; but already holding 3 positions"
+2026-12-22 10:00,own,2,live,IONQ,skip,,34.4950,,,"opened -4.5%, no company news; but already holding 3 positions"
