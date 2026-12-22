@@ -1,7 +1,7 @@
-# Agent report, Tue 22 Dec 2026 13:41 ET (PAPER)
+# Agent report, Tue 22 Dec 2026 13:56 ET (PAPER)
 
-**Balance (agent's own $50):** $46.69  |  **Today:** +0.09  |  **Since start:** -3.31
-**Holding:** CAT (+5.1%), MSTR (+1.9%), KLAC (+0.5%)
+**Balance (agent's own $50):** $46.74  |  **Today:** +0.15  |  **Since start:** -3.26
+**Holding:** CAT (+5.3%), MSTR (+2.1%), KLAC (+0.7%)
 **Strategy:** v2 no-news dip (see strategy.md)
 
 **Finished trades:** 3 (win rate 0%, average win $0.00, average loss $-1.34). *Expectancy* = average profit per trade: $-1.34.
