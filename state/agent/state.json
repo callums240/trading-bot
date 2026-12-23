@@ -52,24 +52,11 @@
    }
   }
  },
- "day": "2026-12-22",
- "day_start_equity": 46.599150081306,
+ "day": "2026-12-23",
+ "day_start_equity": 46.952369107398,
  "proceeds_today": 0.0,
- "checked": [
-  "LRCX",
-  "MRVL",
-  "AMAT",
-  "KLAC",
-  "ARM",
-  "MU",
-  "AMD",
-  "DELL",
-  "NVDA",
-  "ASML",
-  "IONQ",
-  "TSM"
- ],
- "signals_today": 3,
+ "checked": [],
+ "signals_today": 0,
  "no_trade_logged": false,
  "review_day": "2026-12-22"
 }

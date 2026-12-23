@@ -1,13 +1,13 @@
-# Agent report, Tue 22 Dec 2026 15:58 ET (PAPER)
+# Agent report, Wed 23 Dec 2026 09:40 ET (PAPER)
 
-**Balance (agent's own $50):** $47.35  |  **Today:** +0.75  |  **Since start:** -2.65
-**Holding:** CAT (+5.5%), MSTR (+7.9%), KLAC (+1.2%)
+**Balance (agent's own $50):** $46.77  |  **Today:** -0.18  |  **Since start:** -3.23
+**Holding:** CAT (+5.1%), MSTR (+4.0%), KLAC (-0.7%)
 **Strategy:** v2 no-news dip (see strategy.md)
 
 **Finished trades:** 3 (win rate 0%, average win $0.00, average loss $-1.34). *Expectancy* = average profit per trade: $-1.34.
 **Shadow v1b (no price stop):** 2 trades, expectancy $+1.01. Rule: switch only after 30+ shadow trades AND clearly better.
 
-Signals today: 3. Last 5 journal lines:
+Signals today: 0. Last 5 journal lines:
 ```
 2026-12-21 10:10,own,2,live,-,no-trade,,,,,no stock opened 4%+ down with no company news
 2026-12-22 10:00,own,2,live,KLAC,buy,0.068244,136.8620,9.34,,"opened -5.6%, no company news; stop 123.17"
