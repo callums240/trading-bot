@@ -11,3 +11,4 @@
 2026-12-18 equity $46.84 trades 3 win 0% expectancy $-1.34
 2026-12-21 equity $46.77 trades 3 win 0% expectancy $-1.34
 2026-12-22 equity $47.35 trades 3 win 0% expectancy $-1.34
+2026-12-23 equity $47.71 trades 4 win 25% expectancy $-0.82
