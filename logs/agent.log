@@ -321,3 +321,5 @@
 2026-12-22 15:00:49,255 JOURNAL ['2026-12-22 10:00', 'own', 2, 'live', 'DELL', 'skip', '', '339.1100', '', '', 'opened -4.9%, no company news; but already holding 3 positions']
 2026-12-22 15:00:49,435 JOURNAL ['2026-12-22 10:00', 'own', 2, 'live', 'IONQ', 'skip', '', '34.4950', '', '', 'opened -4.5%, no company news; but already holding 3 positions']
 2026-12-23 15:10:46,503 JOURNAL ['2026-12-23 10:10', 'own', 2, 'live', '-', 'no-trade', '', '', '', '', 'no stock opened 4%+ down with no company news']
+2026-12-23 20:43:23,636 JOURNAL ['2026-12-23 15:43', 'own', 2, 'live', 'MSTR', 'sell', '0.162906', '61.4720', '10.01', '0.74', 'target hit (+8.1%)']
+2026-12-23 20:43:23,638 JOURNAL ['2026-12-23 15:43', 'own', 2, 'v1b_no_stop', 'MSTR', 'sell', '0.163130', '61.4900', '10.03', '0.75', 'target hit (+8.1%)']

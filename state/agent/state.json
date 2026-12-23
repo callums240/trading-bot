@@ -1,8 +1,8 @@
 {
  "start_date": "2026-12-03",
  "realized": {
-  "live": -4.012551523786,
-  "v1b_no_stop": 2.0334083265981207
+  "live": -3.268397162458,
+  "v1b_no_stop": 2.782173325797902
  },
  "pos": {
   "live": {
@@ -11,13 +11,6 @@
     "entry": 544.844,
     "since": "2026-12-10",
     "stop": 490.31534839924024,
-    "source": "own"
-   },
-   "MSTR": {
-    "qty": 0.162905946,
-    "entry": 56.904,
-    "since": "2026-12-18",
-    "stop": 51.20618715527671,
     "source": "own"
    },
    "KLAC": {
@@ -36,13 +29,6 @@
     "stop": null,
     "source": "own"
    },
-   "MSTR": {
-    "qty": 0.16312962945528997,
-    "entry": 56.9,
-    "since": "2026-12-18",
-    "stop": null,
-    "source": "own"
-   },
    "DELL": {
     "qty": 0.027563940555976524,
     "entry": 339.11,
@@ -54,7 +40,7 @@
  },
  "day": "2026-12-23",
  "day_start_equity": 46.952369107398,
- "proceeds_today": 0.0,
+ "proceeds_today": 10.014154312512,
  "checked": [],
  "signals_today": 0,
  "no_trade_logged": true,
