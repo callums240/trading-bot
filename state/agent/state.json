@@ -14,13 +14,26 @@
     "source": "own"
    }
   },
-  "v1b_no_stop": {}
+  "v1b_no_stop": {
+   "SMCI": {
+    "qty": 0.3552171476039836,
+    "entry": 26.81,
+    "since": "2026-12-28",
+    "stop": null,
+    "source": "own"
+   }
+  }
  },
  "day": "2026-12-28",
  "day_start_equity": 47.531212511694,
  "proceeds_today": 0.0,
- "checked": [],
- "signals_today": 0,
+ "checked": [
+  "MU",
+  "COIN",
+  "SMCI",
+  "MSTR"
+ ],
+ "signals_today": 1,
  "no_trade_logged": false,
  "review_day": "2026-12-23"
 }
