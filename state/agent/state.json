@@ -2,7 +2,7 @@
  "start_date": "2026-12-03",
  "realized": {
   "live": -2.5194927238380007,
-  "v1b_no_stop": 3.590072423493574
+  "v1b_no_stop": 2.6481822337556338
  },
  "pos": {
   "live": {
@@ -14,21 +14,13 @@
     "source": "own"
    }
   },
-  "v1b_no_stop": {
-   "LRCX": {
-    "qty": 0.04984864724731092,
-    "entry": 196.61,
-    "since": "2026-12-04",
-    "stop": null,
-    "source": "own"
-   }
-  }
+  "v1b_no_stop": {}
  },
- "day": "2026-12-24",
- "day_start_equity": 47.665858969359995,
- "proceeds_today": 10.178904206484,
+ "day": "2026-12-28",
+ "day_start_equity": 47.531212511694,
+ "proceeds_today": 0.0,
  "checked": [],
  "signals_today": 0,
- "no_trade_logged": true,
+ "no_trade_logged": false,
  "review_day": "2026-12-23"
 }
