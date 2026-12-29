@@ -24,16 +24,11 @@
    }
   }
  },
- "day": "2026-12-28",
- "day_start_equity": 47.531212511694,
+ "day": "2026-12-29",
+ "day_start_equity": 47.713765008394,
  "proceeds_today": 0.0,
- "checked": [
-  "MU",
-  "COIN",
-  "SMCI",
-  "MSTR"
- ],
- "signals_today": 1,
+ "checked": [],
+ "signals_today": 0,
  "no_trade_logged": false,
  "review_day": "2026-12-28"
 }
