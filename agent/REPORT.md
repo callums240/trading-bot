@@ -1,7 +1,7 @@
-# Agent report, Tue 29 Dec 2026 09:55 ET (PAPER)
+# Agent report, Tue 29 Dec 2026 10:10 ET (PAPER)
 
-**Balance (agent's own $50):** $47.69  |  **Today:** -0.03  |  **Since start:** -2.31
-**Holding:** KLAC (+2.2%)
+**Balance (agent's own $50):** $47.68  |  **Today:** -0.04  |  **Since start:** -2.32
+**Holding:** KLAC (+2.1%)
 **Strategy:** v2 no-news dip (see strategy.md)
 
 **Finished trades:** 5 (win rate 40%, average win $0.74, average loss $-1.34). *Expectancy* = average profit per trade: $-0.50.
@@ -9,9 +9,9 @@
 
 Signals today: 0. Last 5 journal lines:
 ```
-2026-12-24 09:50,own,2,v1b_no_stop,DELL,sell,0.027564,368.4200,10.16,0.81,target hit (+8.6%)
 2026-12-24 10:10,own,2,live,-,no-trade,,,,,no stock opened 4%+ down with no company news
 2026-12-28 09:30,own,2,v1b_no_stop,LRCX,sell,0.049849,177.7150,8.86,-0.94,time up: 15 days (-9.6%)
 2026-12-28 10:00,own,2,v1b_no_stop,SMCI,buy,0.355217,26.8100,9.52,,"opened -4.3%, no company news (shadow)"
 2026-12-28 10:00,own,2,live,SMCI,skip,,26.8100,,,"opened -4.3%, no company news; but already holding KLAC from the same group (semis)"
+2026-12-29 10:10,own,2,live,-,no-trade,,,,,no stock opened 4%+ down with no company news
 ```

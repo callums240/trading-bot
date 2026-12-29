@@ -50,3 +50,4 @@ time_et,source,strategy_version,book,ticker,side,qty,price,usd,pnl,reason
 2026-12-28 09:30,own,2,v1b_no_stop,LRCX,sell,0.049849,177.7150,8.86,-0.94,time up: 15 days (-9.6%)
 2026-12-28 10:00,own,2,v1b_no_stop,SMCI,buy,0.355217,26.8100,9.52,,"opened -4.3%, no company news (shadow)"
 2026-12-28 10:00,own,2,live,SMCI,skip,,26.8100,,,"opened -4.3%, no company news; but already holding KLAC from the same group (semis)"
+2026-12-29 10:10,own,2,live,-,no-trade,,,,,no stock opened 4%+ down with no company news
