@@ -1,7 +1,7 @@
-# Agent report, Wed 30 Dec 2026 14:37 ET (PAPER)
+# Agent report, Wed 30 Dec 2026 14:53 ET (PAPER)
 
-**Balance (agent's own $50):** $47.45  |  **Today:** -0.24  |  **Since start:** -2.55
-**Holding:** KLAC (-0.4%)
+**Balance (agent's own $50):** $47.46  |  **Today:** -0.22  |  **Since start:** -2.54
+**Holding:** KLAC (-0.2%)
 **Strategy:** v2 no-news dip (see strategy.md)
 
 **Finished trades:** 5 (win rate 40%, average win $0.74, average loss $-1.34). *Expectancy* = average profit per trade: $-0.50.
