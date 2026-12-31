@@ -15,3 +15,4 @@
 2026-12-28 equity $47.82 trades 5 win 40% expectancy $-0.50
 2026-12-29 equity $47.65 trades 5 win 40% expectancy $-0.50
 2026-12-30 equity $47.52 trades 5 win 40% expectancy $-0.50
+2026-12-31 equity $47.31 trades 5 win 40% expectancy $-0.50
